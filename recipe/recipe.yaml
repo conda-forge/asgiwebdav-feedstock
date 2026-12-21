@@ -1,5 +1,5 @@
 context:
-  version: "2.2.1"
+  version: "2.4.0"
 
 package:
   name: asgiwebdav
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/asgiwebdav/asgiwebdav-${{ version }}.tar.gz
-  sha256: b192ee7d601d240dca019efbb7a70bf5e87bff7f3dc98e7b2ec56084f0699e83
+  sha256: 3b6c9652368b5b19973b91729a4efaffd5f5e90ed516ebce8c5d16b68a6e5751
 
 build:
   number: 0
